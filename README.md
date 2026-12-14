@@ -390,6 +390,12 @@ See the [selected experiments](HazardX-Bench/Forecastingcode/docs/selected_exper
 
 **HazardX-Agent** presents a conceptual architecture for coordinating multimodal foundation models and scientific tools as reusable skills. It outlines how these components could support integrated workflows for natural hazard monitoring, forecasting, and decision support.
 
+## 🎬 Demo: Natural Hazard Monitoring and Forecasting
+
+The following video demonstrates HazardX-Agent for natural hazard monitoring and forecasting.
+
+[▶️ Watch the HazardX-Agent Demo](Figs/HazardX%20monitoring%20and%20forecasting%20demo.mp4)
+
 <a id="hazardx-license"></a>
 
 # ⚖️ License
